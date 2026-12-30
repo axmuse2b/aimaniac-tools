@@ -13,7 +13,7 @@ python3 -m aimaniac_tools.jsonl_dedupe --key id input.jsonl > output.jsonl
 cat input.jsonl | python3 -m aimaniac_tools.jsonl_dedupe --key id --keep last
 ```
 
-Records missing the key are passed through unchanged. Invalid JSON lines are reported on stderr and skipped (exit code 2 if any were skipped).
+The key may be a dotted path into nested objects, e.g. `--key user.id`. Records missing the key are passed through unchanged. Invalid JSON lines are reported on stderr and skipped (exit code 2 if any were skipped).
 
 ## Development
 
